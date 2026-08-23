@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supérette El 7aj Premium | Catalogue</title>
+    <link rel="stylesheet" href="style (1).css">
+    <link rel="shortcut icon" href="630224222_26986099007657217_8266423324987029314_n.jpg" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <img src="630224222_26986099007657217_8266423324987029314_n.jpg" alt="Logo Supérette El 7aj">
+        <h1>Supérette El 7aj Premium</h1>
+        <nav>
+            <a href="#promotions">Promotions</a>
+            <a href="#produits">Produits</a>
+            <a href="#categories">Catégories</a>
+            <a href="contact.html">Contact</a>
+            
+            <button id="cart-btn" class="cart-button" type="button" onclick="toggleCart()">
+                🛒 Panier <span id="cart-count" class="cart-count">0</span>
+            </button>
+        
+        </nav>
+    </header>
+    <!-- BANDEAU SUPÉRIEUR -->
+<div class="top-bar">
+  <span> Commande WhatsApp disponible</span>
+</div>
+
+<!-- NAVIGATION / HEADER -->
+<header class="main-header">
+  <div class="header-container">
+    <!-- APRÈS (Correct) -->
+    <div class="logo">
+      <div class="logo-badge"><img src="el7aj logo.jpg" alt=""></div>
+      <div class="logo-text">
+        <span class="brand-title">El Haj</span>
+        <span class="brand-subtitle">SUPÉRETTE</span>
+
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#">Promotions</a>
+      <a href="#">Catégories</a>
+      <a href="#">Produits</a>
+      <a href="contact.html">Contact</a>
+<button type="button" class="cart-btn" onclick="toggleCart()">
+    🛒 Panier <span class="cart-count">0</span>
+</button>      
+    </nav>
+  </div>
+
+  <div class="search-container">
+    <input type="text" placeholder="🔍 Rechercher un produit..." class="search-input">
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+  <div class="hero-container">
+    
+    <!-- Colonne Gauche -->
+    <div class="hero-content">
+      <span class="badge">✈️ NOUVELLE GÉNÉRATION D'ÉPICERIE</span>
+      <h1>Tout ce qu'il vous faut, <span class="highlight">au même endroit.</span></h1>
+      <p>Parcourez le catalogue, ajoutez au panier et commandez en un clic sur WhatsApp — les essentiels du quotidien, sans faire la queue.</p>
+      
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-primary">Découvrir les produits →</a>
+        <a href="#" class="btn btn-secondary">🔥 Voir les promotions</a>
+      </div>
+
+      <div class="hero-tabs">
+        <span class="tab active">PRODUITS</span>
+        <span class="tab">CATÉGORIES</span>
+        <span class="tab">HORAIRES</span>
+        <span class="tab">LIVRAISON</span>
+      </div>
+    </div>
+
+    <!-- Colonne Droite (Carte Ticket) -->
+    <div class="hero-card">
+      <div class="receipt-box">
+        <h3>TICKET DE CAISSE — EL HAJ</h3>
+        <div class="receipt-total">
+          <span>TOTAL</span>
+          <span class="dash">—</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<article>
+<div class="category-carousel-container">
+  <button class="nav-btn prev-btn">&lt;</button>
+  
+  <div class="category-carousel">
+    <!-- Item 1 -->
+    <a href="#pr" class="category-item">
+      <div class="image-wrapper">
+        <img src="images (1).jpg" alt="Nos Promos">
+      </div>
+      <span>Nos Promos </span>
+    </a>
+     <div class="category-carousel">
+    <!-- Item 1 -->
+    <a href="#Biscuits et produits" class="category-item">
+      <div class="image-wrapper">
+        <img src="LISTE.jpg" alt="Nos Promos">
+      </div>
+      <span>Biscuits et produits</span>
+    </a>
+    <div class="category-carousel">
+    <!-- Item 1 -->
+    <a href="#chocolat" class="category-item">
+      <div class="image-wrapper">
+        <img src="CHOCOLAT.jpg" alt="Nos Promos">
+      </div>
+      <span>Chocolat </span>
+    </a>
+    <div class="category-carousel">
+    <!-- Item 1 -->
+    <a href="#PROMOS" class="category-item">
+      <div class="image-wrapper">
+        <img src="fromagerie.webp" alt="Nos Promos">
+      </div>
+      <span>Formagerie </span>
+    </a>
+    <!-- Item 2 -->
+    <a href="" class="category-item">
+      <div class="image-wrapper">
+        <img src="tunis_assida_884427707.webp" alt="عصيدة المولد">
+      </div>
+      <span>عصيدة المولد</span>
+    </a>
+
+    
+
+    <!-- Item 4 -->
+    <a href="#Charcuterie "class="category-item">
+      <div class="image-wrapper">
+        <img src="chrc.jpg" alt="Charcuterie">
+      </div>
+      <span>Charcuterie</span>
+    </a>
+
+    <!-- Item 5 -->
+    <a href="#produits" class="category-item">
+      <div class="image-wrapper">
+        <img src="large-ce-que-les-fruits-secs-apportent-a-notre-sante-d9576.jpg" alt="Produits frais">
+      </div>
+      <span>Produits frais</span>
+    </a>
+
+    <!-- Item 6 -->
+    <a href="#epices et salaisonais" class="category-item">
+      <div class="image-wrapper">
+        <img src="epices.jpg" alt="Épices et salaisons">
+      </div>
+      <span>Épices et salaisons</span>
+    </a>
+
+    <!-- Item 7 -->
+    <a href="#doceur" class="category-item">
+      <div class="image-wrapper">
+        <img src="doceur.webp".jpg" alt="Douceur">
+      </div>
+      <span>Douceur</span>
+    </a>
+
+    <!-- Item 8 -->
+    <a href="#fruits secs" class="category-item">
+      <div class="image-wrapper">
+        <img src="fruits.jpg" alt="Fruits Secs">
+      </div>
+      <span>Fruits Secs</span>
+    </a>
+  </div>
+</article>
+  <button class="nav-btn next-btn">&gt;</button>
+</div>
+    <!-- Modal Panier -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button class="close-btn" type="button" onclick="toggleCart()">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <p class="empty-cart">Votre panier est vide</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total :</strong>
+                    <span id="cart-total">0,00 DT</span>
+                </div>
+                <button id="order-button-modal" class="order-btn" type="button" onclick="sendOrder()" disabled>
+                    Commander via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="welcome-panel">
+        <div>
+            <span class="eyebrow">BIENVENUE CHEZ EL 7AJ</span>
+            <h2>Les essentiels du quotidien, au même endroit.</h2>
+            <p>Découvrez nos offres, nos biscuits, nos chocolats et les produits de l'épicerie.</p>
+        </div>
+        <div class="service-list">
+            <span>✓ Produits sélectionnés</span>
+            <span>✓ Prix avantageux</span>
+            <span>✓ Service de proximité</span>
+        </div>
+    </div>
+
+    <main>
+        <h2 id="pr">Promotions</h2>
+        <div class="promotion-card promotion-zgougou">
+            <p>Zgougou</p>
+            <div class="image-placeholder"><img src="119846861_687014665571254_3499836946304401973_n.webp" alt="Zgougou"></div>
+            <strong class="promotion-price">32,500 DT</strong>
+            <button type="button" onclick="addToCart('Zgougou', 32.5)">Ajouter au panier 🧺</button>
+        </div>
+        <div class="promotion-card promotion-bsisat">
+            <p>Bondo9</p>
+            <div class="image-placeholder"><img src="images.jpg" alt="">bondo9</div>
+            <strong class="promotion-price">160 DT</strong>
+            <button type="button" onclick="addToCart('Bondo9', 160)">Ajouter au panier 🧺</button>
+        </div>
+
+        <section id="produits">
+            <h2 id="categories">Nos catégories</h2>
+            <details>
+                
+            <summary>Biscuits et produits</summary>
+            <div class="Biscuits et produits"></div>
+
+            <div class="product-grid">
+            <div class="product-card">
+                <div id="Biscuits et produits"></div>
+                <p>Biscuit Fourré Chocolat Kif 130g</p>
+                <div class="image-placeholder"><img src="fouree rouge.webp" alt="Fouree rouge"></div>
+                <strong class="product-price">2,200 DT</strong>
+                <button type="button" onclick="addToCart('Fouree rouge', 2.200)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>fourre lait</p>
+                <div class="image-placeholder"><img src="biscuit-fourre-lait.webp" alt="fouree lait">Biscuit Fourré Lait Kif 130g</div>
+                <strong class="product-price">2,200 DT</strong>
+                <button type="button" onclick="addToCart('fouree lait', 2.200)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>smile</p>
+                <div class="image-placeholder"><img src="sableto ù.jpg" alt="Produit 1"></div>
+                <strong class="product-price">2.200 </strong>
+                <button type="button" onclick="addToCart('smile', 2.200)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 2</p>
+                <div class="image-placeholder"><img src="" alt="Produit 2"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 2', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 3</p>
+                <div class="image-placeholder"><img src="" alt="Produit 3"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 3', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 4</p>
+                <div class="image-placeholder"><img src="" alt="Produit 4"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 4', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 5</p>
+                <div class="image-placeholder"><img src="" alt="Produit 5"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 5', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 6</p>
+                <div class="image-placeholder"><img src="" alt="Produit 6"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 6', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            </div>
+            </details>
+            <details>
+            <summary>Chocolat</summary>
+            <div id="chocolat"></div>
+            <div class="Chocolat"></div>
+            <div class="Chocolat"></div>
+            <div class="product-grid">
+            <div class="product-card">
+                <p>Produit 1</p>
+                <div class="image-placeholder"><img src="" alt="Produit 1"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 1', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 2</p>
+                <div class="image-placeholder"><img src="" alt="Produit 2"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 2', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 3</p>
+                <div class="image-placeholder"><img src="" alt="Produit 3"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 3', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 4</p>
+                <div class="image-placeholder"><img src="" alt="Produit 4"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 4', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 5</p>
+                <div class="image-placeholder"><img src="" alt="Produit 5"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 5', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 6</p>
+                <div class="image-placeholder"><img src="" alt="Produit 6"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 6', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            </div>
+            
+</details>
+<details>
+            <summary>Épicerie</summary>
+            <div class="Epicerie"></div>
+            <div class="product-grid">
+            <div class="product-card">
+                <p>Produit 1</p>
+                <div class="image-placeholder"><img src="" alt="Produit 1"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 1', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 2</p>
+                <div class="image-placeholder"><img src="" alt="Produit 2"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 2', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 3</p>
+                <div class="image-placeholder"><img src="" alt="Produit 3"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 3', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 4</p>
+                <div class="image-placeholder"><img src="" alt="Produit 4"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 4', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 5</p>
+                <div class="image-placeholder"><img src="" alt="Produit 5"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 5', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 6</p>
+                <div class="image-placeholder"><img src="" alt="Produit 6"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 6', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 7</p>
+                <div class="image-placeholder"><img src="" alt="Produit 7"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 7', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            <div class="product-card">
+                <p>Produit 8</p>
+                <div class="image-placeholder"><img src="" alt="Produit 8"></div>
+                <strong class="product-price">0,000 DT</strong>
+                <button type="button" onclick="addToCart('Produit 8', 0.000)">Ajouter au panier 🧺</button>
+            </div>
+            </div>
+        </details>
+            <details>
+                
+            <summary>Formagerie</summary>
+            <div id="PROMOS"></div>
+            <div class="product-grid">
+            <div class="product-card">
+                <p>Biscuit Fourré Chocolat Kif 130g</p>
+                <div class="image-placeholder"><img src="fouree rouge.webp" alt="Fouree rouge"></div>
+                <strong class="product-price">2,200 DT</strong>
+                <button type="button" onclick="addToCart('Fouree rouge', 2.200)">Ajouter au panier 🧺</button>
+            </div>
+            </details>
+            <details>
+                
+            <summary>Charcuterie</summary>
+            <div id="Charcuterie"></div>
+            <div class="product-grid">
+            <div class="product-card">
+                <p>Biscuit Fourré Chocolat Kif 130g</p>
+                <div class="image-placeholder"><img src="fouree rouge.webp" alt="Fouree rouge"></div>
+                <strong class="product-price">2,200 DT</strong>
+                <button type="button" onclick="addToCart('Fouree rouge', 2.200)">Ajouter au panier 🧺</button>
+            </div>
+            
+        </details>
+          <details>      
+            <summary>produits frais</summary>
+            <div class="product-grid">
+            <div class="product-card">
+            <div id="produits"></div>
+                <p>Biscuit Fourré Chocolat Kif 130g</p>
+                <div class="image-placeholder"><img src="fouree rouge.webp" alt="Fouree rouge"></div>
+                <strong class="product-price">2,200 DT</strong>
+                <button type="button" onclick="addToCart('Fouree rouge', 2.200)">Ajouter au panier 🧺</button>
+            </div>
+            </details>
+            <details>
+                
+            <summary>epices et salaisonais</summary>
+            <div id="epices et salaisonais"></div>
+            <div class="product-grid">
+            <div class="product-card">
+                <p>Biscuit Fourré Chocolat Kif 130g</p>
+                <div class="image-placeholder"><img src="fouree rouge.webp" alt="Fouree rouge"></div>
+                <strong class="product-price">2,200 DT</strong>
+                <button type="button" onclick="addToCart('Fouree rouge', 2.200)">Ajouter au panier 🧺</button>
+            </div>
+            
+        </details>
+              <details>
+            <summary>Doceur</summary>
+            <div id="doceur"></div>
+            <div class="product-grid">
+            <div class="product-card">
+                <p>Biscuit Fourré Chocolat Kif 130g</p>
+                <div class="image-placeholder"><img src="fouree rouge.webp" alt="Fouree rouge"></div>
+                <strong class="product-price">2,200 DT</strong>
+                <button type="button" onclick="addToCart('Fouree rouge', 2.200)">Ajouter au panier 🧺</button>
+            </div>
+            </details>  
+            <details>
+                
+            <summary>Fruits secs</summary>
+            <div id="fruits secs"></div>
+            <div class="product-grid">
+            <div class="product-card">
+                <p>Biscuit Fourré Chocolat Kif 130g</p>
+                <div class="image-placeholder"><img src="fouree rouge.webp" alt="Fouree rouge"></div>
+                <strong class="product-price">2,200 DT</strong>
+                <button type="button" onclick="addToCart('Fouree rouge', 2.200)">Ajouter au panier 🧺</button>
+            </div> 
+            </details>             
+
+        <!-- SECTION MARQUES / LOGOS -->
+<div class="brands-section">
+  <div class="brands-carousel">
+    <div class="brand-item"><img src="londor.jpg" alt="Landor"></div>
+    <div class="brand-item"><img src="delice.png" alt="Délice"></div>
+    <div class="brand-item"><img src="kaiser.jpg" alt="Kaiser"></div>
+    <div class="brand-item"><img src="lilas.jpg" alt="lilas"></div>
+    <div class="brand-item"><img src="lepi d'pr.jpg" alt="lepi d'or"></div>
+    <div class="brand-item"><img src="vitalait.jpg" alt="vitalait"></div>
+   
+  </div>
+</div>
+
+<!-- SECTION AVANTAGES -->
+<div class="features-section">
+  <div class="feature-card">
+    <div class="feature-icon">🚚</div>
+    <div class="feature-text">
+      <h3>Livraison</h3>
+      <p>Livraison Sousse</p>
+    </div>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">🏅</div>
+    <div class="feature-text">
+      <h3>Qualité garantie</h3>
+      <p>Produits de haute qualité</p>
+    </div>
+  </div>
+
+  <div class="feature-card">
+    <div class="feature-icon">🎧</div>
+    <div class="feature-text">
+      <h3>Service client</h3>
+      <p>Disponible 24/7 par téléphone</p>
+    </div>
+  </div>
+</div>
+<!-- SECTION FAQ (Foire Aux Questions) -->
+<section class="faq-section">
+    <div class="faq-container">
+        <h2>Foire Aux Questions (FAQ)</h2>
+        <p class="faq-subtitle">Retrouvez les réponses aux questions les plus fréquentes ci-dessous.</p>
+
+        <div class="faq-accordion">
+            <!-- Question 1 -->
+            <details class="faq-item">
+                <summary>Pourquoi la Supérette El Haj est-elle le meilleur choix ?</summary>
+                <div class="faq-answer">
+                    <p>Chez El Haj, vous trouvez absolument tout ce dont vous avez besoin au quotidien sous un même toit, avec un choix très varié et un rapport qualité-prix imbattable.</p>
+                </div>
+            </details>
+
+            <!-- Question 2 -->
+            <file-content filename="index.html">
+            <details class="faq-item">
+                <summary>Proposez-vous les meilleurs prix du marché ?</summary>
+                <div class="faq-answer">
+                    <p>Oui ! Nos prix sont très compétitifs et étudiés pour vous offrir les tarifs les plus avantageux sur l'ensemble de notre catalogue (épicerie, biscuits, chocolats, etc.).</p>
+                </div>
+            </details>
+            </file-content>
+
+            <!-- Question 3 -->
+            <details class="faq-item">
+                <summary>Le service de préparation et livraison est-il rapide ?</summary>
+                <div class="faq-answer">
+                    <p>Absolument. Dès que vous validez votre panier via WhatsApp, notre équipe prépare votre commande en un temps record pour garantir un service ultra-rapide.</p>
+                </div>
+            </details>
+
+            <!-- Question 4 -->
+            <details class="faq-item">
+                <summary>Comment passer une commande en ligne ?</summary>
+                <div class="faq-answer">
+                    <p>Il vous suffit d'ajouter vos produits préférés au panier, puis de cliquer sur "Commander sur WhatsApp". Votre liste sera automatiquement transmise à notre équipe !</p>
+                </div>
+            </details>
+        </div>
+    </div>
+
+               </section>
+    </main>
+
+    <footer>
+        <p>Tous droits réservés — El 7aj Premium 2026</p>
+        <footer class="site-footer">
+  <!-- Bandeau supérieur d'information -->
+  <div class="footer-top-bar">
+    <div class="top-bar-content">
+      <h2>Haj Premuim La Grande Épicerie</h2>
+      <div class="top-contacts">
+        <span>📞 25 957 772</span>
+        <span>👤 Assistant(e) e-commerce</span>
+        <span>📞 25 957 772</span>
+        <span>👤 Assistant(e) e-commerce</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenu principal du footer -->
+  <div class="footer-main">
+    <div class="footer-logo">
+      <div class="logo-circle"><img src="el7aj logo.jpg" alt=""></div>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-column">
+        <h4>Conditions générales d'utilisation</h4>
+        <ul>
+          <li><a href="#">Conditions d'utilisation</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+          <li><a href="#">Politique de retour</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Service client</h4>
+        <ul>
+          <li><a href="#">Retours & Échanges</a></li>
+          <li><a href="#">Service clientèle</a></li>
+          <li><a href="#">À propos de nous</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Livraison et paiement</h4>
+        <ul>
+          <li><a href="#">Frais de livraison</a></li>
+          <li><a href="#">Suivi de commande</a></li>
+          <li><a href="#">Modes de paiement</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <ul>
+          <li>Boutique Haj Premuim La Grande Épicerie</li>
+          <li>+216 31376645</li>
+          <li>cp.e-commerce@hajpremuim.com.tn</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Réseaux sociaux -->
+    <div class="footer-social">
+      <p>SUIVEZ-NOUS</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/profile.php?id=61587762516357" class="social-btn"><img src="face1.jpg" alt=""></a>
+        <a href="https://www.instagram.com/elhajpremium/" class="social-btn"><img src="instagram.png" alt=""></a>
+      </div>
+    </div>
+  </div>
+  
+</footer>
+    </footer>
+
+    <aside class="cart-bar" aria-live="polite">
+        <div>
+            <strong>Votre panier</strong>
+            <span id="cart-summary">0 article - 0,00 DT</span>
+        </div>
+        <button id="order-button-bar" type="button" onclick="sendOrder()" disabled>
+            Commander sur WhatsApp
+        </button>
+    </aside>
+
+ <script>
+    const cart = [];
+
+    function toggleCart() {
+        const modal = document.getElementById("cart-modal");
+        if (modal) {
+            modal.classList.toggle("active");
+        }
+    }
+
+    function addToCart(name, price) {
+        const numericPrice = parseFloat(price);
+        const existingProduct = cart.find(item => item.name === name);
+
+        if (existingProduct) {
+            existingProduct.quantity += 1;
+        } else {
+            cart.push({ name: name, price: numericPrice, quantity: 1 });
+        }
+
+        updateCart();
+        
+        const modal = document.getElementById("cart-modal");
+        if (modal) modal.classList.add("active");
+    }
+
+    function removeFromCart(index) {
+        cart.splice(index, 1);
+        updateCart();
+    }
+
+    function updateQuantity(index, quantity) {
+        if (quantity <= 0) {
+            removeFromCart(index);
+        } else {
+            cart[index].quantity = quantity;
+            updateCart();
+        }
+    }
+
+    function updateCart() {
+        const cartCount = cart.reduce((total, item) => total + item.quantity, 0);
+        const cartTotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+
+        document.querySelectorAll("#cart-count, .cart-count").forEach(el => {
+            el.textContent = cartCount;
+        });
+
+        const cartItemsContainer = document.getElementById("cart-items");
+        if (cartItemsContainer) {
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = '<p class="empty-cart">Votre panier est vide</p>';
+            } else {
+                cartItemsContainer.innerHTML = cart.map((item, index) => `
+                    <div class="cart-item">
+                        <div class="item-info">
+                            <p class="item-name">${item.name}</p>
+                            <span class="item-price">${item.price.toFixed(3).replace(".", ",")} DT</span>
+                        </div>
+                        <div class="item-controls">
+                            <button type="button" onclick="updateQuantity(${index}, ${item.quantity - 1})">−</button>
+                            <span class="item-qty">${item.quantity}</span>
+                            <button type="button" onclick="updateQuantity(${index}, ${item.quantity + 1})">+</button>
+                        </div>
+                        <div class="item-total">
+                            ${(item.price * item.quantity).toFixed(3).replace(".", ",")} DT
+                        </div>
+                        <button class="remove-btn" type="button" onclick="removeFromCart(${index})">✕</button>
+                    </div>
+                `).join("");
+            }
+        }
+
+        const totalText = `${cartTotal.toFixed(3).replace(".", ",")} DT`;
+        
+        const totalEl = document.getElementById("cart-total");
+        if (totalEl) totalEl.textContent = totalText;
+        
+        const summaryEl = document.getElementById("cart-summary");
+        if (summaryEl) summaryEl.textContent = `${cartCount} article${cartCount > 1 ? "s" : ""} - ${totalText}`;
+
+        const btnModal = document.getElementById("order-button-modal");
+        const btnBar = document.getElementById("order-button-bar");
+        if (btnModal) btnModal.disabled = cart.length === 0;
+        if (btnBar) btnBar.disabled = cart.length === 0;
+    }
+
+    function sendOrder() {
+        if (cart.length === 0) return;
+
+        const lines = cart.map(item =>
+            `- ${item.name} x${item.quantity}: ${(item.price * item.quantity).toFixed(3)} DT`
+        );
+        const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+        const message = [
+            "Bonjour, je souhaite commander :",
+            ...lines,
+            `Total : ${total.toFixed(3)} DT`
+        ].join("\n");
+
+        window.open(`https://wa.me/21625777679?text=${encodeURIComponent(message)}`, "_blank");
+        
+        cart.length = 0;
+        updateCart();
+        toggleCart();
+    }
+
+    // --- RECHERCHE EN TEMPS RÉEL (FIX) ---
+    document.addEventListener("DOMContentLoaded", function () {
+        const searchInputs = document.querySelectorAll(".search-input");
+
+        searchInputs.forEach(input => {
+            input.addEventListener("keyup", filterProducts);
+            input.addEventListener("input", filterProducts);
+        });
+
+        function filterProducts(e) {
+            const searchTerm = e.target.value.toLowerCase().trim();
+            const productCards = document.querySelectorAll(".product-card, .promotion-card");
+
+            productCards.forEach(card => {
+                // Chercher tout le texte présent dans la carte du produit
+                const cardText = card.textContent.toLowerCase();
+                
+                if (searchTerm === "" || cardText.includes(searchTerm)) {
+                    card.style.display = ""; 
+                } else {
+                    card.style.display = "none"; 
+                }
+            });
+
+            // Ouvrir automatiquement les sections <details> s'il y a un résultat
+            document.querySelectorAll("details").forEach(details => {
+                if (searchTerm !== "") {
+                    const hasVisibleCards = Array.from(details.querySelectorAll(".product-card")).some(
+                        card => card.style.display !== "none"
+                    );
+                    if (hasVisibleCards) {
+                        details.open = true;
+                    }
+                }
+            });
+        }
+    });
+</script>
+</body>
+</html>
